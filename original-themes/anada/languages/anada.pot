@@ -1,0 +1,834 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anada\n"
+"POT-Creation-Date: 2024-12-13 17:16+0530\n"
+"PO-Revision-Date: 2024-12-13 17:17+0530\n"
+"Last-Translator: \n"
+"Language-Team: sales@creativedigital.tech\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.2\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: esc_attr_e;esc_attr__;esc_attr;__;__e;_e;esc_html_x;"
+"_x;esc_attr_x;__x;esc_html__;esc_html_e;esc_html\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:20
+msgid "404 Error"
+msgstr ""
+
+#: 404.php:22 archive.php:50 author.php:23 category.php:23 index.php:29
+#: page-templates/blog-2column.php:18 page-templates/blog-3column.php:18
+#: page-templates/blog-single.php:18 page-templates/blog-standard.php:18
+#: page-templates/pages.php:18 page.php:24 search.php:23 single.php:24
+#: tag.php:23
+msgid "Home"
+msgstr ""
+
+#: 404.php:23
+msgid "Page Not Found"
+msgstr ""
+
+#: 404.php:35 404.php:41
+msgid "Thumb"
+msgstr ""
+
+#: 404.php:45
+msgid "404"
+msgstr ""
+
+#: 404.php:46
+msgid "Sorry Page Was Not Found!"
+msgstr ""
+
+#: 404.php:47
+msgid "Back to Home"
+msgstr ""
+
+#: archive.php:23
+msgid "Daily Archives: "
+msgstr ""
+
+#: archive.php:26
+msgid "Monthly Archives: "
+msgstr ""
+
+#: archive.php:30
+msgid "Yearly Archives: "
+msgstr ""
+
+#: archive.php:44 archive.php:51
+msgid "Archives"
+msgstr ""
+
+#: author.php:21
+msgid "All posts by "
+msgstr ""
+
+#: author.php:24 search.php:24
+msgid "Search Results"
+msgstr ""
+
+#: category.php:21
+msgid "Category Archives: "
+msgstr ""
+
+#: category.php:24
+msgid "Category"
+msgstr ""
+
+#: comments.php:18
+msgid "0 Comment"
+msgstr ""
+
+#: comments.php:18
+msgid "1 Comment"
+msgstr ""
+
+#: comments.php:18
+msgid "% Comments"
+msgstr ""
+
+#: comments.php:42
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:53
+msgid "Leave a Comment"
+msgstr ""
+
+#: comments.php:61
+msgid "Name"
+msgstr ""
+
+#: comments.php:67 inc/anada-options/config.php:132
+msgid "Email"
+msgstr ""
+
+#: comments.php:74
+msgid "Your Comment"
+msgstr ""
+
+#: comments.php:76
+msgid "Post Comment"
+msgstr ""
+
+#: footer-v1.php:22 footer.php:23 header-v1.php:74 header-v1.php:75
+#: header-v1.php:77 header-v1.php:78 header-v2.php:61 header-v2.php:62
+#: header-v2.php:64 header-v2.php:65 header-v3.php:74 header-v3.php:76
+#: header-v4.php:60 header-v4.php:62 header-v5.php:74 header-v5.php:76
+#: header.php:74 header.php:75 header.php:77 header.php:78
+#: inc/anada-options/config.php:52 inc/anada-options/config.php:59
+#: inc/anada-options/config.php:381
+msgid "Logo"
+msgstr ""
+
+#: footer-v1.php:114 footer.php:115 inc/anada-options/config.php:406
+msgid "&copy; Copyright 2024. Anada WordPres Theme By WordPressRiver"
+msgstr ""
+
+#: functions.php:46
+msgid "on"
+msgstr ""
+
+#: functions.php:303
+msgid "Main Sidebar"
+msgstr ""
+
+#: functions.php:305
+msgid "Widgets in this area will be shown on all posts and pages."
+msgstr ""
+
+#: functions.php:415 functions.php:431 functions.php:447 functions.php:464
+#: functions.php:481
+msgid ""
+"Import process may take 2-5 minutes. If you facing any issues please contact "
+"our support."
+msgstr ""
+
+#: header-v1.php:46 header-v3.php:46 header-v5.php:46 header.php:46
+#: search.php:54 searchform.php:4
+msgid "Search Here..."
+msgstr ""
+
+#: inc/anada-class-wp-bootstrap-navwalker.php:365
+msgid "Add a menu"
+msgstr ""
+
+#: inc/anada-options/config.php:21
+msgid "Anada Options"
+msgstr ""
+
+#: inc/anada-options/config.php:47
+msgid "Header"
+msgstr ""
+
+#: inc/anada-options/config.php:48
+msgid "header"
+msgstr ""
+
+#: inc/anada-options/config.php:69
+msgid "Sticky Logo"
+msgstr ""
+
+#: inc/anada-options/config.php:79 inc/anada-options/config.php:120
+#: inc/anada-options/config.php:152 inc/anada-options/config.php:184
+#: inc/anada-options/config.php:262 inc/anada-options/config.php:286
+#: inc/anada-options/config.php:310 inc/anada-options/config.php:334
+#: inc/anada-options/config.php:562 inc/anada-options/config.php:589
+#: inc/anada-options/config.php:616 inc/anada-options/config.php:643
+msgid "Icon Class"
+msgstr ""
+
+#: inc/anada-options/config.php:81 inc/anada-options/config.php:122
+#: inc/anada-options/config.php:154 inc/anada-options/config.php:186
+#: inc/anada-options/config.php:264 inc/anada-options/config.php:288
+#: inc/anada-options/config.php:312 inc/anada-options/config.php:336
+#: inc/anada-options/config.php:564 inc/anada-options/config.php:591
+#: inc/anada-options/config.php:618 inc/anada-options/config.php:645
+msgid "Paste Font-Aweosme Icon Class"
+msgstr ""
+
+#: inc/anada-options/config.php:83 inc/anada-options/config.php:156
+msgid "flaticon-call-1"
+msgstr ""
+
+#: inc/anada-options/config.php:88
+msgid "Text"
+msgstr ""
+
+#: inc/anada-options/config.php:91
+msgid "+123(456)123"
+msgstr ""
+
+#: inc/anada-options/config.php:98 inc/anada-options/config.php:108
+#: inc/anada-options/config.php:492 inc/anada-options/config.php:502
+msgid "Contact Info"
+msgstr ""
+
+#: inc/anada-options/config.php:99
+msgid "contact"
+msgstr ""
+
+#: inc/anada-options/config.php:105 inc/anada-options/config.php:220
+#: inc/anada-options/config.php:247 inc/anada-options/config.php:441
+#: inc/anada-options/config.php:470 inc/anada-options/config.php:499
+msgid "Heading"
+msgstr ""
+
+#: inc/anada-options/config.php:113
+msgid "Info Section One"
+msgstr ""
+
+#: inc/anada-options/config.php:124
+msgid "flaticon-email"
+msgstr ""
+
+#: inc/anada-options/config.php:129 inc/anada-options/config.php:161
+#: inc/anada-options/config.php:193
+msgid "Title"
+msgstr ""
+
+#: inc/anada-options/config.php:137 inc/anada-options/config.php:169
+#: inc/anada-options/config.php:201 inc/anada-options/config.php:412
+#: inc/anada-options/config.php:508
+msgid "Description"
+msgstr ""
+
+#: inc/anada-options/config.php:140
+msgid "Info@gmail.com"
+msgstr ""
+
+#: inc/anada-options/config.php:145
+msgid "Info Section Two"
+msgstr ""
+
+#: inc/anada-options/config.php:164
+msgid "Phone"
+msgstr ""
+
+#: inc/anada-options/config.php:172
+msgid "+123 456 7890"
+msgstr ""
+
+#: inc/anada-options/config.php:177
+msgid "Info Section Three"
+msgstr ""
+
+#: inc/anada-options/config.php:188
+msgid "flaticon-countdown"
+msgstr ""
+
+#: inc/anada-options/config.php:196
+msgid "Office Hours"
+msgstr ""
+
+#: inc/anada-options/config.php:204
+msgid "Sat - Wed : 8:00 - 4:00"
+msgstr ""
+
+#: inc/anada-options/config.php:213 inc/anada-options/config.php:223
+#: inc/anada-options/config.php:231
+msgid "Additional Links"
+msgstr ""
+
+#: inc/anada-options/config.php:214
+msgid "h2"
+msgstr ""
+
+#: inc/anada-options/config.php:228 inc/anada-options/config.php:421
+#: inc/anada-options/config.php:450 inc/anada-options/config.php:479
+msgid "Menu Location"
+msgstr ""
+
+#: inc/anada-options/config.php:240 inc/anada-options/config.php:250
+msgid "Connect With Us"
+msgstr ""
+
+#: inc/anada-options/config.php:241
+msgid "h3"
+msgstr ""
+
+#: inc/anada-options/config.php:255 inc/anada-options/config.php:554
+msgid "Section One"
+msgstr ""
+
+#: inc/anada-options/config.php:266 inc/anada-options/config.php:566
+msgid "fab fa-facebook-f"
+msgstr ""
+
+#: inc/anada-options/config.php:271 inc/anada-options/config.php:295
+#: inc/anada-options/config.php:319 inc/anada-options/config.php:343
+#: inc/anada-options/config.php:572 inc/anada-options/config.php:599
+#: inc/anada-options/config.php:626 inc/anada-options/config.php:653
+msgid "Link"
+msgstr ""
+
+#: inc/anada-options/config.php:274 inc/anada-options/config.php:298
+#: inc/anada-options/config.php:322 inc/anada-options/config.php:346
+#: inc/anada-options/config.php:575 inc/anada-options/config.php:602
+#: inc/anada-options/config.php:629 inc/anada-options/config.php:656
+msgid "#"
+msgstr ""
+
+#: inc/anada-options/config.php:279 inc/anada-options/config.php:303
+#: inc/anada-options/config.php:581 inc/anada-options/config.php:608
+msgid "Section Three"
+msgstr ""
+
+#: inc/anada-options/config.php:290 inc/anada-options/config.php:593
+msgid "fab fa-twitter"
+msgstr ""
+
+#: inc/anada-options/config.php:314 inc/anada-options/config.php:620
+msgid "fab fa-pinterest"
+msgstr ""
+
+#: inc/anada-options/config.php:327 inc/anada-options/config.php:635
+msgid "Section Four"
+msgstr ""
+
+#: inc/anada-options/config.php:338
+msgid "fab fa-dribbble"
+msgstr ""
+
+#: inc/anada-options/config.php:356 inc/anada-options/config.php:362
+msgid "Footer"
+msgstr ""
+
+#: inc/anada-options/config.php:357
+msgid "footer"
+msgstr ""
+
+#: inc/anada-options/config.php:363
+msgid "Enable to display Footer"
+msgstr ""
+
+#: inc/anada-options/config.php:366
+msgid "Enabled"
+msgstr ""
+
+#: inc/anada-options/config.php:367
+msgid "Disabled"
+msgstr ""
+
+#: inc/anada-options/config.php:374
+msgid "Anada"
+msgstr ""
+
+#: inc/anada-options/config.php:375
+msgid "fs1"
+msgstr ""
+
+#: inc/anada-options/config.php:392
+msgid "Light Logo"
+msgstr ""
+
+#: inc/anada-options/config.php:403
+msgid "Footer Text"
+msgstr ""
+
+#: inc/anada-options/config.php:415
+msgid ""
+"Required honoured trifling eat pleasure man relation. Assurance yet bed was "
+"improving furniture man. Distrusts delighted "
+msgstr ""
+
+#: inc/anada-options/config.php:424
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/anada-options/config.php:434
+msgid "Usefull Link"
+msgstr ""
+
+#: inc/anada-options/config.php:435
+msgid "fs2"
+msgstr ""
+
+#: inc/anada-options/config.php:444 inc/anada-options/config.php:453
+msgid "Usefull Links"
+msgstr ""
+
+#: inc/anada-options/config.php:463 inc/anada-options/config.php:473
+#: inc/anada-options/config.php:482
+msgid "Services"
+msgstr ""
+
+#: inc/anada-options/config.php:464
+msgid "fs3"
+msgstr ""
+
+#: inc/anada-options/config.php:493
+msgid "fs4"
+msgstr ""
+
+#: inc/anada-options/config.php:511
+msgid ""
+"Possible offering at contempt mr distance stronger an. Attachment excellence "
+"announcing"
+msgstr ""
+
+#: inc/anada-options/config.php:517
+msgid "Info One Title"
+msgstr ""
+
+#: inc/anada-options/config.php:520
+msgid "Email:"
+msgstr ""
+
+#: inc/anada-options/config.php:526
+msgid "Info One"
+msgstr ""
+
+#: inc/anada-options/config.php:529
+msgid "sales@creativedigital.tech"
+msgstr ""
+
+#: inc/anada-options/config.php:536
+msgid "Info Two Title"
+msgstr ""
+
+#: inc/anada-options/config.php:539
+msgid "Contact:"
+msgstr ""
+
+#: inc/anada-options/config.php:545
+msgid "Info Two"
+msgstr ""
+
+#: inc/anada-options/config.php:548
+msgid "+44-20-7328-4499"
+msgstr ""
+
+#: inc/anada-options/config.php:647
+msgid "fab fa-youtube"
+msgstr ""
+
+#: index.php:27 index.php:30 page-templates/blog-2column.php:19
+#: page-templates/blog-3column.php:19 page-templates/blog-single.php:19
+#: page-templates/blog-standard.php:19
+msgid "Blog"
+msgstr ""
+
+#: page-templates/blog-2column.php:60 page-templates/blog-3column.php:60
+#: page-templates/blog-standard.php:60 template-parts/content.php:29
+msgid "STICKY POST"
+msgstr ""
+
+#: page-templates/blog-2column.php:79 page-templates/blog-3column.php:79
+#: page-templates/blog-standard.php:79 template-parts/content.php:48
+msgid "Read More"
+msgstr ""
+
+#: page.php:25 single.php:25
+msgid "Blog Details"
+msgstr ""
+
+#: search.php:21
+msgid "Search Results For : "
+msgstr ""
+
+#: search.php:50
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: tag.php:21
+msgid "Tag Archives: "
+msgstr ""
+
+#: tag.php:24
+msgid "Tag Archives"
+msgstr ""
+
+#: template-parts/content-page.php:40
+msgid "Previous Post"
+msgstr ""
+
+#: template-parts/content-page.php:41
+msgid "Next Post"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:393
+#: tgm-plugin/class-tgm-plugin-activation.php:912
+#: tgm-plugin/class-tgm-plugin-activation.php:2618
+#: tgm-plugin/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:394
+#: tgm-plugin/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:395
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:1019
+#: tgm-plugin/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:1206
+#: tgm-plugin/class-tgm-plugin-activation.php:3033
+msgid "and"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2067
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2358
+msgid "Required"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2406
+msgid "Active"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2427
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2567
+msgid "unknown"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2633
+msgid "Source"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2634
+msgid "Type"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2688
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2693
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2802
+msgid "Install"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2811
+msgid "Activate"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3588
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3594
+#: tgm-plugin/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3594
+#: tgm-plugin/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3597
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#: tgm-plugin/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: tgm-plugin/recommend_plugins.php:63
+msgid "Contact Form 7"
+msgstr ""
+
+#: tgm-plugin/recommend_plugins.php:69
+msgid "One Click Demo Import"
+msgstr ""
+
+#: tgm-plugin/recommend_plugins.php:83
+msgid "Redux Framework"
+msgstr ""
+
+#: tgm-plugin/recommend_plugins.php:89
+msgid "Anada Extensions"
+msgstr ""

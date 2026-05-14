@@ -1,0 +1,706 @@
+.color-customizer a.opener {
+  background: #FF512F;
+}
+
+.color-customizer .text-theme {
+  color: #FF512F;
+}
+
+/*Bootsnav Css*/
+
+.navbar .side .widget .contact li .icon i {
+  color: #FF512F;
+}
+
+nav.navbar .quote-btn a {
+  border: 2px solid #FF512F;
+}
+
+.attr-nav ul.cart-list li.total a {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.attr-nav ul.cart-list li.total a:hover {
+  background: #FF512F none repeat scroll 0 0 !important;
+}
+
+nav.navbar.bootsnav li.dropdown ul.dropdown-menu > li > a .badge {
+  background: #FF512F;
+}
+
+.attr-nav > ul > li > a span.badge {
+  background-color: #FF512F;
+}
+
+.navbar.bg-dark .top-search {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.navbar .side .widget li a:hover {
+  color: #FF512F;
+}
+
+.navbar .side .widget.social li a:hover {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.navbar .side .address li .icon i {
+  color: #FF512F;
+}
+
+.side .widget ul.link li a {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav .share.dark ul > li > a {
+  background-color: #FF512F;
+}
+
+nav.navbar.bootsnav .share ul > li > a:hover {
+  color: #FF512F;
+}
+
+nav.navbar.navbar-default.bootsnav.navbar-fixed-light::after {
+  background: #FF512F;
+}
+
+nav.navbar.navbar-default.bootsnav.navbar-fixed-light a.navbar-brand::before {
+  background: #FF512F;
+}
+
+nav.navbar.bootsnav ul.nav > li > a.active {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav.active-bg ul.nav > li > a.active {
+  background: #FF512F !important;
+}
+
+nav.navbar.bootsnav.active-border ul.nav > li > a.active::before {
+  border-bottom: 3px solid #FF512F;
+}
+
+nav.navbar.bootsnav ul.nav > li.active > a {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav.active-full ul.nav > li > a.active,
+nav.navbar.bootsnav.active-full ul.nav > li > a:hover {
+  background: #FF512F none repeat scroll 0 0 !important;
+}
+
+
+nav.navbar.bootsnav ul.nav > li > a:hover {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav ul.navbar-right li.dropdown ul.dropdown-menu li a:hover {
+  color: #FF512F;
+}
+
+ nav.navbar.bootsnav ul.navbar-left li.dropdown ul.dropdown-menu li a:hover {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav ul.dropdown-menu.megamenu-content .content ul.menu-col li a:hover {
+  color: #FF512F;
+}
+
+nav.bootsnav.navbar-sidebar ul.nav > li > a:hover {
+  color: #FF512F;
+}
+
+nav.navbar.bootsnav ul.nav li.dropdown > ul.dropdown-menu li:hover > a {
+  background-color: transparent !important;
+  color: #FF512F !important;
+}
+
+.attr-nav > ul > li.contact i {
+  color: #FF512F;
+}
+
+.attr-nav.menu li:last-child a {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.attr-nav.button li a i {
+  color: #FF512F;
+}
+
+/*Responsive.css*/
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .project-items-area .gallery-content .mix-item-menu button.active {
+    color: #FF512F;
+  }
+}
+
+
+/*Style.Css*/
+
+.bg-theme {
+  background-color: #FF512F;
+}
+
+.gradient-bg {
+  background-color: #FF512F;
+}
+
+.shadow.theme::after {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.shadow.theme-hard::after {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.btn-gray.border {
+  color: #FF512F;
+}
+
+.btn-gray.border:hover {
+  background-color: #FF512F;
+  border: 2px solid #FF512F;
+}
+
+.btn.btn-light.effect:hover, 
+.btn.btn-light.effect:focus {
+  background-color: #FF512F;
+  border: 2px solid #FF512F;
+}
+
+.btn-standard {
+  color: #FF512F;
+}
+
+.btn-standard i {
+  color: #FF512F;
+}
+
+.bg-theme .btn-standard:hover,
+.bg-dark .btn-standard:hover,
+.bg-gradient .btn-standard:hover,
+.shadow .btn-standard:hover {
+  color: #FF512F;
+}
+
+
+.bg-gradient {
+  background-color: #FF512F;
+}
+
+.btn-theme {
+  background-color: #FF512F;
+  border: 2px solid #FF512F;
+}
+
+.btn-theme.border {
+  color: #FF512F !important;
+  border: 2px solid #FF512F;
+}
+
+.btn-theme.border:hover {
+  background-color: #FF512F;
+  border: 2px solid #FF512F;
+}
+
+.btn-theme.effect:hover, 
+.btn-theme.effect:focus {
+  background: #FF512F none repeat scroll 0 0;
+  border: 2px solid #FF512F;
+}
+
+.btn-gradient,
+.btn-gradient:focus {
+  background-color: #FF512F;
+}
+
+.btn-gradient:hover {
+  background-color: #FF512F;
+}
+
+.btn-simple {
+  color: #FF512F;
+}
+
+.attr-nav > a.btn-theme.effect:hover, 
+.attr-nav > a.btn-theme.effect, 
+.attr-nav > a.btn-theme.effect:focus {
+  background: #FF512F none repeat scroll 0 0;
+  border: 2px solid #FF512F;
+}
+
+.attr-nav.social li a {
+  color: #FF512F;
+}
+
+.site-heading h4 {
+  color: #FF512F;
+}
+
+.site-heading h4::after {
+  background: #FF512F;
+}
+
+.site-heading.clean h2 span {
+  color: #FF512F;
+}
+
+.site-heading h2 span {
+  color: #FF512F;
+}
+
+.site-heading h2 span {
+  color: #FF512F;
+}
+
+.rectangular-shape::after {
+  background: #FF512F;
+}
+
+.circular-shape::after {
+  border: 50px solid #FF512F;
+}
+
+.top-bar-area .info li i {
+  color: #FF512F;
+}
+
+.top-bar-area .button a {
+  border: 2px solid #FF512F;
+}
+
+.banner-area h2 strong::after {
+  background: #FF512F;
+}
+
+.video-play-button {
+  color: #FF512F;
+}
+
+.video-play-button.theme:before,
+.video-play-button.theme:after {
+  background: #FF512F repeat scroll 0 0;
+}
+
+
+.video-play-button i {
+  color: #FF512F;
+}
+
+.about-area .heading h4 {
+  color: #FF512F;
+}
+
+.about-area .heading h4::after {
+  background: #FF512F;
+}
+
+.about-area .items-box .info > h5 {
+  color: #FF512F;
+}
+
+.about-area .items-box .info ul li h5::after {
+  color: #FF512F;
+}
+
+.center-tabs .nav-tabs li a.active::after {
+  background: #FF512F;
+}
+
+.center-tabs .nav-tabs li a.active::before {
+  border: 2px solid #FF512F;
+}
+
+.center-tabs .tab-content {
+  border-top: 3px solid #FF512F;
+}
+
+.about-area .items-box .about-tabs .nav-tabs li.nav-item a.active::after {
+  background: #FF512F;
+}
+
+.about-area .items-box .about-tabs .nav-tabs li.nav-item a.active {
+  color: #FF512F;
+}
+
+.choseus-items .info ul li i {
+  color: #FF512F;
+}
+
+.our-features-area .feature-items .item {
+  border-bottom: 3px solid #FF512F;
+}
+
+.our-features-area .feature-items.feature-carousel.owl-carousel .owl-dot.active span::after {
+  background: #FF512F;
+}
+
+.feature-box .item .bottom a {
+  color: #FF512F;
+}
+
+
+.feature-box .feature-2-col-carousel.owl-carousel .owl-dot.active span::after {
+  background: #FF512F;
+}
+
+.services-area .services-items.services-carousel.owl-carousel .owl-dot.active span::after {
+  background: #FF512F;
+}
+
+.services-single-area .services-content .row ul li::after {
+  color: #FF512F;
+}
+
+.services-single-area .services-sidebar .sidebar-item li a:hover {
+  color: #FF512F;
+}
+
+.services-single-area .services-sidebar .sidebar-item li.active a {
+  color: #FF512F;
+}
+
+.services-single-area .services-sidebar .sidebar-item ul.contact li .icon i {
+  color: #FF512F;
+}
+
+.services-list-area .services-list-items a i {
+  color: #FF512F;
+}
+
+.choseus-area .info h5 {
+  color: #FF512F;
+}
+
+.works-process-items .item .info span {
+  color: #FF512F;
+}
+
+.works-process-items .item .icon span {
+  color: #FF512F;
+}
+
+.team-items .mail i {
+  color: #FF512F;
+}
+
+.our-team-area .team-items .thumb .social li a {
+  background: #FF512F;
+}
+
+.team-single-area .right-info span {
+  color: #FF512F;
+}
+
+.testimonials-area .testimonial-items .carousel-item i {
+  color: #FF512F;
+}
+
+.testimonial-items span {
+  color: #FF512F;
+}
+
+.project-items-area .gallery-content .mix-item-menu button.active::after {
+  background: #FF512F;
+}
+
+.projects-area .projects-items .info li {
+  color: #FF512F;
+}
+
+.projects-area .projects-items .projects-carousel.owl-carousel .owl-dot.active span::after {
+  background: #FF512F;
+}
+
+.case-details-area .case-basic {
+  border-bottom: 3px solid #FF512F;
+}
+
+.case-details-area .case-basic .item i {
+  color: #FF512F;
+}
+
+.case-details-info ul li::after {
+  color: #FF512F;
+}
+
+.case-details-area .case-single-carousel .owl-nav .owl-prev, 
+.case-details-area .case-single-carousel .owl-nav .owl-next {
+  color: #FF512F;
+}
+
+.our-story-area .story-items .item span {
+  border: 4px solid #FF512F;
+
+}
+
+.pricing-items .pricing-header .icon::before {
+  border: 1px solid #FF512F;
+}
+
+.pricing-items .pricing-header .icon i {
+  color: #FF512F;
+}
+
+.pricing-items .pricing-header .icon .shape-top .shape {
+  background: #FF512F;
+}
+
+.pricing-items .pricing-header .icon .shape-bottom .shape {
+  background: #FF512F;
+}
+
+.pricing-items .pricing-header .icon .shape-bottom .shape {
+  background: #FF512F;
+}
+
+.blog-area .blog-items .info .meta i {
+  color: #FF512F;
+}
+
+.blog-area .sidebar .title h4::after {
+  border-bottom: 1px solid #FF512F;
+}
+
+.blog-area .sidebar input[type="submit"]:hover {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.blog-area .sidebar .sidebar-item li a:hover {
+  color: #FF512F;
+}
+
+.sidebar-item.recent-post .meta-title i {
+  color: #FF512F;
+}
+
+.sidebar-item.recent-post li a:hover {
+  color: #FF512F;
+}
+
+.sidebar-item.tags ul li a:hover {
+  color: #FF512F;
+}
+
+.blog-area.single .item .content-box span {
+  background: #FF512F none repeat scroll 0 0;
+}
+
+.blog-area .item blockquote::after {
+  color: #FF512F;
+}
+
+.blog-area .blog-content .share li a {
+  display: inline-block;
+  color: #FF512F;
+}
+
+.blog-area.single .post-pagi-area a {
+  color: #FF512F;
+}
+
+.blog-area.single .post-pagi-area a:hover {
+  color: #FF512F;
+}
+
+.comments-info a:hover {
+  color: #FF512F;
+}
+
+.comments-form button:hover {
+  background-color: #FF512F;
+}
+
+.login-area .content .sign-up a {
+  color: #FF512F;
+}
+
+footer .f-items .f-item.link li a:hover {
+  color: #FF512F;
+}
+
+footer .footer-bottom ul li a:hover {
+  color: #FF512F;
+}
+
+footer .footer-bottom p a {
+  color: #FF512F;
+}
+
+.tagcloud a:hover {
+  color: #FF512F;
+}
+
+#wp-calendar a, a:active, a:focus, a:hover {
+  color: #FF512F;
+}
+
+.wp-calendar-nav-prev a,
+.wp-calendar-nav-next a {
+  color: #FF512F;
+}
+
+input[type="submit"],
+.wp-block-search__button{
+  background: #FF512F;
+}
+
+.button-fix {
+  background: #FF512F;
+}
+
+body.dark-layout .contact-area .left-item .info-items::before {
+  background: #FF512F;
+}
+
+body.dark-layout .works-process-items .item .icon span {
+  background: #FF512F;
+}
+
+/*Gradient Colors*/
+
+.features-list .item {
+  background: linear-gradient(to bottom, #FF512F 0%,rgba(240,152,25,1) 100%);
+}
+
+.services-area .services-items .item::after {
+  background: linear-gradient(to bottom, #FF512F 0%,rgba(240,152,25,1) 100%);
+}
+
+.pricing-area .pricing-item::after {
+  background: linear-gradient(to bottom, #FF512F 0%,rgba(240,152,25,1) 100%);
+}
+
+.btn-gradient:hover {
+  background-image: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.btn-simple:after {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.banner-area.rectangular-shape::after {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 47%, rgba(240,152,25,1) 100%);
+}
+
+body.dark-layout .btn-simple {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.btn-gradient,
+.btn-gradient:focus {
+  background-image: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.banner-area .content form button {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.center-tabs .nav-tabs li a.active {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.skill-items .progress-box .progress .progress-bar {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.services-single-area .services-sidebar .sidebar-item .sidebar-title {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.works-process-items .item .icon i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.our-team-area .team-items .info .social ul {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.our-team-area .team-items .item .info > a {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.projects-area .projects-items .item-effect a {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.our-story-area .story-items .single-item:first-child .item span,
+.our-story-area .story-items .single-item .item:hover span {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.blog-area .sidebar button[type="submit"] {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.comments-form button {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.contact-area .left-item .info-items .item .icon i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  -webkit-background-clip: text;
+}
+
+.contact-area form button i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.login-area .content button {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.demo-area.demo-conten .single-item a span {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.gradient-bg {
+  background-image: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.bg-gradient {
+  background-image: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  background-color: #FF512F;
+}
+
+.about-area .video img {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+}
+
+.our-features-area .feature-items .item > i,
+.our-features-area .feature-items .item .icon i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  -webkit-background-clip: text;
+}
+
+.feature-box .item .bottom > i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  -webkit-background-clip: text;
+}
+
+.services-area .services-items .item > i {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  -webkit-background-clip: text;
+}
+
+.fun-factor-area .item .timer {
+  background: linear-gradient(90deg, rgba(255,81,47,1) 0%, rgba(240,152,25,1) 100%);
+  -webkit-background-clip: text;
+}
+
+body.dark-layout .services-area .services-items .item > i {
+    background: linear-gradient(97deg, rgba(255,81,47,1) 44%, rgba(240,152,25,1) 100%);
+    -webkit-background-clip: text;
+}
+
+body.dark-layout .our-features-area .feature-items .item > i, 
+body.dark-layout .our-features-area .feature-items .item .icon i {
+  background: linear-gradient(97deg, rgba(255,81,47,1) 44%, rgba(240,152,25,1) 100%);
+      -webkit-background-clip: text;
+}
+
+body.dark-layout .feature-box .item .bottom > i {
+    background: linear-gradient(97deg, rgba(255,81,47,1) 44%, rgba(240,152,25,1) 100%);
+    -webkit-background-clip: text;
+}

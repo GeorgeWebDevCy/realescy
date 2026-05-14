@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+# Local deployment / FTP credentials
+*.local
+*.secrets
+*.secret
+ftp-credentials*
+siteground-credentials*
+realescy-ftp*

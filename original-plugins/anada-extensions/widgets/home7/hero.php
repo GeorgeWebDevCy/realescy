@@ -1,0 +1,203 @@
+<?php
+
+/**
+* Adds new shortcode "home7-hero-section-shortcode" and registers it to
+* the WPBakery Visual Composer plugin
+*
+*/
+
+
+// If this file is called directly, abort
+
+if ( ! defined( 'ABSPATH' ) ) {
+    die ('Silly human what are you doing here');
+}
+
+
+if ( ! class_exists( 'home7_hero_section' ) ) {
+
+    class home7_hero_section {
+
+
+        /**
+        * Main constructor
+        *
+        */
+        public function __construct() {
+
+            // Registers the shortcode in WordPress
+            add_shortcode( 'home7-hero-section-shortcode', array( 'home7_hero_section', 'output' ) );
+
+            // Map shortcode to Visual Composer
+            if ( function_exists( 'vc_lean_map' ) ) {
+                vc_lean_map( 'home7-hero-section-shortcode', array( 'home7_hero_section', 'map' ) );
+            }
+
+        }
+
+
+        /**
+        * Map shortcode to VC
+    *
+    * This is an array of all your settings which become the shortcode attributes ($atts)
+        * for the output.
+        *
+        */
+        public static function map() {
+            return array(
+                'name'        => esc_html__( 'Hero Section', 'anada' ),
+                'description' => esc_html__( 'Home7 - Hero Section', 'anada' ),
+                'base'        => 'vc_infobox',
+                'category' => __('Home-7', 'anada'),
+                'icon' => plugin_dir_path( __FILE__ ) . 'assets/img/note.png',
+                'params'      => array(
+
+                    // Hero Attributes
+                    array(
+                        'type'       => 'attach_image',
+                        'holder' => 'img',
+                        'heading' => esc_html__( 'Hero Image', 'anada' ),
+                        'param_name' => 'heroimg',
+                        // 'value' => __( 'Default value', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'General',
+                    ),
+
+                    array(
+                        'type'       => 'attach_image',
+                        'holder' => 'img',
+                        'heading' => esc_html__( 'Bg Image', 'anada' ),
+                        'param_name' => 'bgimg',
+                        // 'value' => __( 'Default value', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'General',
+                    ),
+
+                    array(
+                        'type' => 'textfield',
+                        'holder' => 'h1',
+                        'class' => 'title-class',
+                        'heading' => esc_html__( 'Heading', 'anada' ),
+                        'param_name' => 'title',
+                        'value' => esc_html__( 'Applying Data Science', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'General',
+                    ),
+
+                    array(
+                        'type' => 'textfield',
+                        'holder' => 'h1',
+                        'class' => 'title-class',
+                        'heading' => esc_html__( 'Bold Text', 'anada' ),
+                        'param_name' => 'bold',
+                        'value' => esc_html__( 'And Techniques with Systems', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'General',
+                    ),
+                
+
+                    array(
+                        'type' => 'textfield',
+                        'holder' => 'h1',
+                        'heading' => esc_html__( 'Button Text', 'anada' ),
+                        'param_name' => 'button_text',
+                        'value' => esc_html__( 'Get Started ', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'Button',
+                    ),
+
+                    array(
+                        'type' => 'textfield',
+                        'holder' => 'h1',
+                        'heading' => esc_html__( 'Button Link', 'anada' ),
+                        'param_name' => 'button_link',
+                        'value' => esc_html__( '#', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'Button',
+                    ),
+
+                    array(
+                        'type' => 'textfield',
+                        'holder' => 'h1',
+                        'heading' => esc_html__( 'Button Icon Class', 'anada' ),
+                        'description' => sprintf( esc_html__( 'To Choose Icons Class Visit %sFont Awesome Icons%s', 'anada' ), '<a href="https://fontawesome.com/icons?d=gallery" target="_blank">', '</a>' ),
+                        'param_name' => 'button_icon',
+                        'value' => esc_html__( 'fas fa-plus', 'anada' ),
+                        'admin_label' => false,
+                        'weight' => 0,
+                        'group' => 'Button',
+                    ),
+                   
+                ),
+            );
+        }
+
+
+        /**
+        * Shortcode output
+        *
+        */
+        public static function output( $atts = null ) {
+
+            extract(
+                shortcode_atts(
+                    array(
+                        'heroimg' => 'heroimg',
+                        'bgimg' => 'bgimg',
+                        'title'   => 'Applying Data Science',
+                        'bold'   => 'And Techniques with Systems',
+                        'button_text'   => 'Get Started ',
+                        'button_link'   => '#',
+                        'button_icon'   => 'fas fa-plus',
+                    ),
+                    $atts
+                )
+            );
+
+        $img_url = wp_get_attachment_image_src( $heroimg, "full");
+        $img_url1 = wp_get_attachment_image_src( $bgimg, "full");
+        
+
+        // Fill $html var with data
+        $html = '<!-- Start Banner 
+    ============================================= -->
+    <div class="banner-area thumb-pos pad-responsive text-combo shape-top">
+        <div class="item">
+            <div class="box-table">
+                <div class="box-cell">
+                    <div class="container">
+                        <div class="row">
+                            <div class="double-items">
+                                <div class="col-lg-6 info">
+                                    <h2 class="wow fadeInDown" data-wow-duration="1s"><span>'. $title .'</span>'. $bold .'</h2>';
+        if (empty($button_text)) {}
+            else {
+        $html.='<a class="btn circle btn-md btn-gradient wow fadeInUp" data-wow-duration="1.8s" href="'. $button_link .'">'. $button_text .' <i class="'. $button_icon .'"></i></a>'; }
+        $html.='</div>
+                      <div class="col-lg-6 thumb">
+                      <img class="wow fadeInRight" src="'. $img_url[0] .'" alt="Thumb">
+                                    <img class="absolute wow fadeInUp"  data-wow-duration="2.5s" src="'. $img_url1[0] .'" alt="Thumb">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Banner -->';
+
+        return $html;
+
+        }
+
+    }
+
+}
+new home7_hero_section;

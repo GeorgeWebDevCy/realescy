@@ -1,0 +1,700 @@
+{
+  "plugin": {
+    "name": "WP Debug Toolkit Pro",
+    "namespace": "wpdebugtoolkit/v1",
+    "description": "Advanced debugging, query logging, and performance monitoring for WordPress"
+  },
+  "cli_commands": {
+    "dbtk debug": {
+      "description": "Control WordPress debug mode (WP_DEBUG, WP_DEBUG_LOG, WP_DEBUG_DISPLAY)",
+      "subcommands": {
+        "on": {
+          "description": "Enable WP_DEBUG and WP_DEBUG_LOG",
+          "options": {
+            "--display": "Also enable WP_DEBUG_DISPLAY"
+          }
+        },
+        "off": {
+          "description": "Disable all debug constants"
+        },
+        "status": {
+          "description": "Show current debug settings",
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        }
+      }
+    },
+    "dbtk log": {
+      "description": "Manage the WordPress debug.log file",
+      "subcommands": {
+        "clear": {
+          "description": "Clear the debug.log file",
+          "options": {
+            "--yes": "Skip confirmation prompt"
+          }
+        },
+        "stats": {
+          "description": "Show debug.log file statistics (size, path, existence)",
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        }
+      }
+    },
+    "dbtk query-log": {
+      "description": "Control database query logging with performance analysis",
+      "subcommands": {
+        "on": {
+          "description": "Enable SAVEQUERIES and enhanced query logging"
+        },
+        "off": {
+          "description": "Disable query logging"
+        },
+        "clear": {
+          "description": "Clear query log files",
+          "options": {
+            "--all": "Clear all rotated query log files, not just current",
+            "--yes": "Skip confirmation prompt"
+          }
+        },
+        "stats": {
+          "description": "Show query logging statistics (enabled status, file size, entries)",
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        }
+      }
+    },
+    "dbtk viewer": {
+      "description": "Manage the standalone log viewer (independent React app at web root)",
+      "subcommands": {
+        "setup": {
+          "description": "Install the standalone viewer to the web root",
+          "options": {
+            "--password": "Required. Set the viewer password (minimum 8 characters)"
+          }
+        },
+        "remove": {
+          "description": "Remove the standalone viewer from the web root",
+          "options": {
+            "--yes": "Skip confirmation prompt"
+          }
+        },
+        "status": {
+          "description": "Show viewer installation status and URL",
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        }
+      }
+    },
+    "dbtk license": {
+      "description": "Manage WP Debug Toolkit Pro license activation",
+      "subcommands": {
+        "activate": {
+          "description": "Activate a license key",
+          "positional_args": {
+            "key": "The license key to activate"
+          }
+        },
+        "deactivate": {
+          "description": "Deactivate the current license"
+        },
+        "status": {
+          "description": "Show current license activation status",
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        }
+      }
+    },
+    "dbtk api": {
+      "description": "Discover, search, inspect, and call any WordPress REST API endpoint",
+      "subcommands": {
+        "list": {
+          "description": "List REST routes from the schema store",
+          "options": {
+            "--namespace": "Filter by REST namespace (e.g., wc/v3)",
+            "--method": "Filter by HTTP method (GET, POST, PUT, DELETE)",
+            "--source": "Filter by source plugin (e.g., wpdebugtoolkit, woocommerce)",
+            "--format": "Output format: table or json (default: table)"
+          }
+        },
+        "discover": {
+          "description": "Scan all registered REST routes and save to schema store"
+        },
+        "call": {
+          "description": "Call any REST endpoint via internal dispatch",
+          "positional_args": {
+            "method": "HTTP method (GET, POST, PUT, DELETE)",
+            "route": "REST route path (e.g., /wp/v2/posts)"
+          },
+          "options": {
+            "--params": "JSON object of parameters",
+            "--profile": "Enable profiling (optional value: queries or summary)",
+            "--format": "Output format: json (default: json)"
+          }
+        },
+        "search": {
+          "description": "Search routes by keyword across paths, descriptions, and parameters",
+          "positional_args": {
+            "keyword": "Search term"
+          },
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        },
+        "show": {
+          "description": "Show full detail for a specific route (params, methods, auth, description)",
+          "positional_args": {
+            "route": "REST route path (e.g., /wp/v2/posts)"
+          },
+          "options": {
+            "--format": "Output format: table or json (default: table)"
+          }
+        },
+        "edit": {
+          "description": "Annotate an endpoint with a custom description",
+          "positional_args": {
+            "route": "REST route path to annotate"
+          },
+          "options": {
+            "--description": "Description text to save"
+          }
+        }
+      }
+    }
+  },
+  "endpoint_groups": {
+    "settings": {
+      "description": "Manage WordPress debug configuration constants",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/settings",
+          "methods": ["GET"],
+          "description": "Get current debug settings (WP_DEBUG, WP_DEBUG_LOG, WP_DEBUG_DISPLAY, enhanced query logging)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings",
+          "methods": ["PUT"],
+          "description": "Toggle debug constants on or off",
+          "auth": "admin",
+          "params": {
+            "debug_enabled": { "type": "boolean", "required": false, "description": "Enable or disable WP_DEBUG" },
+            "debug_display": { "type": "boolean", "required": false, "description": "Enable or disable WP_DEBUG_DISPLAY" },
+            "debug_log": { "type": "boolean", "required": false, "description": "Enable or disable WP_DEBUG_LOG" },
+            "enhanced_query_logging": { "type": "boolean", "required": false, "description": "Enable or disable the db.php drop-in for enhanced query logging" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings/log-retention",
+          "methods": ["PUT"],
+          "description": "Update log retention and auto-cleanup settings",
+          "auth": "admin",
+          "params": {
+            "query_log_retention_days": { "type": "integer", "required": false, "description": "Days to keep query logs" },
+            "error_log_retention_days": { "type": "integer", "required": false, "description": "Days to keep error logs" },
+            "auto_cleanup_enabled": { "type": "boolean", "required": false, "description": "Enable automatic log cleanup" },
+            "error_log_max_size_mb": { "type": "number", "required": false, "description": "Maximum error log size in MB" },
+            "query_log_max_size_mb": { "type": "number", "required": false, "description": "Maximum query log size in MB" },
+            "error_log_cleanup_method": { "type": "string", "required": false, "description": "Cleanup method: delete, archive, or truncate" },
+            "archived_log_retention_days": { "type": "integer", "required": false, "description": "Days to keep archived logs" },
+            "error_log_truncate_keep_mb": { "type": "number", "required": false, "description": "MB to keep when truncating" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings/memory-limit",
+          "methods": ["PUT"],
+          "description": "Update PHP memory limit override",
+          "auth": "admin",
+          "params": {
+            "enabled": { "type": "boolean", "required": true, "description": "Enable or disable memory limit override" },
+            "memory_limit": { "type": "string", "required": false, "description": "Memory limit value (e.g., 256M)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings/upload-limit",
+          "methods": ["PUT"],
+          "description": "Update file upload size limit override",
+          "auth": "admin",
+          "params": {
+            "enabled": { "type": "boolean", "required": true, "description": "Enable or disable upload limit override" },
+            "upload_max_filesize": { "type": "string", "required": false, "description": "Upload limit value (e.g., 100M)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings/all",
+          "methods": ["GET"],
+          "description": "Get all plugin settings at once (debug, log retention, memory, upload, UI)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/settings/manual-cleanup",
+          "methods": ["POST"],
+          "description": "Manually trigger log cleanup (applies retention rules immediately)",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    },
+    "log-level": {
+      "description": "Control the internal logging verbosity of WP Debug Toolkit",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/log-level",
+          "methods": ["GET"],
+          "description": "Get the current plugin log level",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/log-level",
+          "methods": ["PUT"],
+          "description": "Set the plugin log level",
+          "auth": "admin",
+          "params": {
+            "level": { "type": "string", "required": true, "description": "Log level: debug, info, warning, or error" }
+          }
+        }
+      ]
+    },
+    "admin-ui": {
+      "description": "Configure the WP Debug Toolkit admin interface preferences",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/admin-ui-settings",
+          "methods": ["GET"],
+          "description": "Get admin UI settings (menu location, admin bar visibility, partner discounts)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/admin-ui-settings",
+          "methods": ["PUT"],
+          "description": "Update admin UI settings",
+          "auth": "admin",
+          "params": {
+            "menu_location": { "type": "string", "required": false, "description": "Menu position: top-level or tools" },
+            "show_admin_bar": { "type": "boolean", "required": false, "description": "Show debug info in admin bar" },
+            "show_partner_discounts": { "type": "boolean", "required": false, "description": "Show partner discount notices" }
+          }
+        }
+      ]
+    },
+    "viewer": {
+      "description": "Manage the standalone log viewer (WordPress-independent React app)",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/setup-viewer",
+          "methods": ["POST"],
+          "description": "Install the standalone viewer to the web root",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/remove-viewer",
+          "methods": ["POST"],
+          "description": "Remove the standalone viewer from the web root",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-url",
+          "methods": ["GET"],
+          "description": "Get the current viewer URL",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-url",
+          "methods": ["PUT"],
+          "description": "Update the viewer custom URL path",
+          "auth": "admin",
+          "params": {
+            "custom_url": { "type": "string", "required": true, "description": "Custom URL path (alphanumeric, dashes, underscores, max 50 chars)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/repair-viewer",
+          "methods": ["PUT"],
+          "description": "Repair viewer directory file permissions",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-password",
+          "methods": ["GET"],
+          "description": "Check whether viewer password protection is enabled",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-password",
+          "methods": ["PUT"],
+          "description": "Set or update the viewer password",
+          "auth": "admin",
+          "params": {
+            "password": { "type": "string", "required": true, "description": "Viewer password" },
+            "is_password_protection_enabled": { "type": "boolean", "required": false, "description": "Enable or disable password protection" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/setup-viewer-with-password",
+          "methods": ["POST"],
+          "description": "Install the standalone viewer with password protection in a single step",
+          "auth": "admin",
+          "params": {
+            "password": { "type": "string", "required": true, "description": "Viewer password (minimum 8 characters)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-ip-binding",
+          "methods": ["GET"],
+          "description": "Get viewer IP binding status (restricts access to authenticated IP)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-ip-binding",
+          "methods": ["PUT"],
+          "description": "Enable or disable viewer IP binding",
+          "auth": "admin",
+          "params": {
+            "disabled": { "type": "boolean", "required": true, "description": "Set true to disable IP binding" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-rate-limits",
+          "methods": ["GET"],
+          "description": "Get viewer rate limit entries (brute-force protection records)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/viewer-rate-limits",
+          "methods": ["DELETE"],
+          "description": "Clear viewer rate limit entries",
+          "auth": "admin",
+          "params": {
+            "ip": { "type": "string", "required": false, "description": "Specific IP to clear (empty clears all)" }
+          }
+        }
+      ]
+    },
+    "license": {
+      "description": "Manage WP Debug Toolkit Pro license activation and status",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/license-status",
+          "methods": ["GET"],
+          "description": "Get license activation status",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/activate-license",
+          "methods": ["POST"],
+          "description": "Activate a license key",
+          "auth": "admin",
+          "params": {
+            "license_key": { "type": "string", "required": true, "description": "License key to activate" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/license-details",
+          "methods": ["GET"],
+          "description": "Get detailed license information (expiry, activations, tier)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/deactivate-license",
+          "methods": ["POST"],
+          "description": "Deactivate the current license",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    },
+    "health": {
+      "description": "WordPress site health and configuration checks",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/health-check",
+          "methods": ["GET"],
+          "description": "Run WordPress health check and return results",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/test-config",
+          "methods": ["PUT"],
+          "description": "Test whether wp-config.php is writable",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/validate-path",
+          "methods": ["POST"],
+          "description": "Validate a file path for safety (checks traversal, blocklists)",
+          "auth": "admin",
+          "params": {
+            "path": { "type": "string", "required": true, "description": "File path to validate" },
+            "type": { "type": "string", "required": true, "description": "Path type: config or log" }
+          }
+        }
+      ]
+    },
+    "query-logger": {
+      "description": "Database query logging with performance analysis, slow query detection, and time-limited recording",
+      "module": "MODULE_QUERY",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/status",
+          "methods": ["GET"],
+          "description": "Get query logging status (enabled, threshold, log file info)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/enable",
+          "methods": ["POST"],
+          "description": "Enable query logging (activates SAVEQUERIES and enhanced db.php drop-in)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/disable",
+          "methods": ["POST"],
+          "description": "Disable query logging",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/statistics",
+          "methods": ["GET"],
+          "description": "Get query log statistics (entry count, file size, last modified)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/recent",
+          "methods": ["GET"],
+          "description": "Get recent logged queries with full analysis",
+          "auth": "admin",
+          "params": {
+            "limit": { "type": "integer", "required": false, "default": 10, "description": "Number of entries to return (max 100)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/clear",
+          "methods": ["POST"],
+          "description": "Clear the current query log file",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/clear-all-logs",
+          "methods": ["POST"],
+          "description": "Clear all query log files including rotated logs",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/record",
+          "methods": ["POST"],
+          "description": "Start a time-limited query recording session",
+          "auth": "admin",
+          "params": {
+            "duration": { "type": "integer", "required": true, "description": "Recording duration in seconds (1-3600)" },
+            "shareable": { "type": "boolean", "required": false, "default": false, "description": "Generate a shareable recording URL" },
+            "max_uses": { "type": "integer", "required": false, "description": "Max views for shareable URL (1-100)" },
+            "expires_in": { "type": "integer", "required": false, "description": "Shareable URL expiry in seconds" },
+            "allow_download": { "type": "boolean", "required": false, "description": "Allow downloading recording data" },
+            "tag": { "type": "string", "required": false, "description": "Tag to label the recording session" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/stop-recording",
+          "methods": ["POST"],
+          "description": "Stop an active query recording session",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/recording-status",
+          "methods": ["GET"],
+          "description": "Get active recording session status (remaining time, tag, metadata)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/always-log",
+          "methods": ["GET"],
+          "description": "Get always-log-queries override status",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/query-logger/always-log",
+          "methods": ["POST"],
+          "description": "Enable or disable always-log-queries override (logs every query regardless of recording)",
+          "auth": "admin",
+          "params": {
+            "enabled": { "type": "boolean", "required": true, "description": "Enable or disable always-log" }
+          }
+        }
+      ]
+    },
+    "debug-log": {
+      "description": "Manage the WordPress debug.log file",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/debug-log/stats",
+          "methods": ["GET"],
+          "description": "Get debug.log file statistics (size, path, last modified)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/debug-log/clear",
+          "methods": ["POST"],
+          "description": "Clear the debug.log file",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    },
+    "notifications": {
+      "description": "Error notification emails with customizable templates",
+      "module": "MODULE_EMAIL",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/notifications/settings",
+          "methods": ["GET"],
+          "description": "Get error notification settings (enabled, email, levels, rate limits)",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/notifications/settings",
+          "methods": ["PUT"],
+          "description": "Update error notification settings",
+          "auth": "admin",
+          "params": {
+            "enabled": { "type": "boolean", "required": false, "description": "Enable or disable notifications" },
+            "email": { "type": "string", "required": false, "description": "Notification email address" },
+            "levels": { "type": "object", "required": false, "description": "Error levels to notify on" },
+            "rate_limit": { "type": "integer", "required": false, "description": "Minimum seconds between notifications" },
+            "global_limit": { "type": "integer", "required": false, "description": "Max notifications per hour (1-100)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/notifications/history",
+          "methods": ["GET"],
+          "description": "Get notification history",
+          "auth": "admin",
+          "params": {
+            "limit": { "type": "integer", "required": false, "default": 100, "description": "Number of entries (max 1000)" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/notifications/test",
+          "methods": ["POST"],
+          "description": "Send a test notification email",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    },
+    "mu-plugin": {
+      "description": "Manage the MU-plugin for early error capture (catches fatal errors before plugins load)",
+      "module": "MODULE_EMAIL",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/mu-plugin/status",
+          "methods": ["GET"],
+          "description": "Check MU-plugin installation status",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/mu-plugin/install",
+          "methods": ["POST"],
+          "description": "Install the error notification MU-plugin",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/mu-plugin/remove",
+          "methods": ["POST"],
+          "description": "Remove the error notification MU-plugin",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    },
+    "email-customization": {
+      "description": "Customize error notification email templates (branding, layout, content)",
+      "module": "MODULE_EMAIL",
+      "routes": [
+        {
+          "route": "/wpdebugtoolkit/v1/email-customization",
+          "methods": ["GET"],
+          "description": "Get current email customization settings",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/email-customization",
+          "methods": ["POST"],
+          "description": "Save email customization settings (company name, branding, layout, content)",
+          "auth": "admin",
+          "params": {
+            "company_name": { "type": "string", "required": false, "description": "Company name in email header" },
+            "from_name": { "type": "string", "required": false, "description": "Sender name" },
+            "logo_url": { "type": "string", "required": false, "description": "URL to company logo" },
+            "logo_height": { "type": "integer", "required": false, "description": "Logo height in pixels (20-200)" },
+            "brand_color": { "type": "string", "required": false, "description": "Brand color hex code" },
+            "support_email": { "type": "string", "required": false, "description": "Support email address" },
+            "support_url": { "type": "string", "required": false, "description": "Support page URL" },
+            "email_intro": { "type": "string", "required": false, "description": "Intro text for error emails" },
+            "recovery_button_text": { "type": "string", "required": false, "description": "Recovery button label" },
+            "recovery_description": { "type": "string", "required": false, "description": "Recovery section description" },
+            "footer_text": { "type": "string", "required": false, "description": "Email footer text" },
+            "button_style": { "type": "string", "required": false, "description": "Button style: gradient, solid, or outlined" },
+            "email_width": { "type": "string", "required": false, "description": "Email width: narrow, standard, or wide" },
+            "font_family": { "type": "string", "required": false, "description": "Font: system, arial, helvetica, georgia, or verdana" },
+            "white_label_mode": { "type": "boolean", "required": false, "description": "Enable white label mode (hides WPDT branding)" },
+            "include_recovery": { "type": "boolean", "required": false, "description": "Include recovery mode section in emails" }
+          }
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/email-customization/reset",
+          "methods": ["POST"],
+          "description": "Reset email customization to defaults",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/email-customization/preview",
+          "methods": ["POST"],
+          "description": "Generate a preview of the customized email template",
+          "auth": "admin",
+          "params": {}
+        },
+        {
+          "route": "/wpdebugtoolkit/v1/email-customization/test",
+          "methods": ["POST"],
+          "description": "Send a test email with current customization settings",
+          "auth": "admin",
+          "params": {}
+        }
+      ]
+    }
+  }
+}
